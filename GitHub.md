@@ -32,6 +32,11 @@ https://stackoverflow.com/questions/68775869/support-for-password-authentication
 
 
 ***
+Pour mettre à jour le dossier sur notre ordinateur : 
+
+`git pull`
+
+***
 Documentation
 
 Git : https://git-scm.com/doc
